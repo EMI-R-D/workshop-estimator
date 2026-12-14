@@ -358,6 +358,8 @@
     var scroll = window.scrollY;
     updaters = [];
     app.innerHTML = '';
+    // results must cover every assembly before views read them (e.g. one just added or duplicated)
+    if (S.project) { try { S.result = E.computeProject(S.project); } catch (e) { console.error(e); } }
     var r = S.route;
     var view;
     if (r[0] === 'connect') view = connectView();
