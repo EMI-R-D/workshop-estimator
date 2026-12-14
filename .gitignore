@@ -1,0 +1,9 @@
+# Estimates, prices and salaries never go in this public repository.
+data/
+*.xlsm
+*.xlsx
+*.xls
+web/_test/
+web/_apptest.html
+__pycache__/
+*.pyc
